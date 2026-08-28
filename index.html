@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+<script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <title>Drill 2 ICT</title>
+</head>
+<body>
+    <form>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <title>Drill 2 ICT</title>
+
+    <style>
+        body {
+            background-color: #d8f3ef;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #4b2e20;
+            padding-top: 60px;
+        }
+
+        .calculator {
+            background-color: #fff8ed;
+            width: 350px;
+            margin: auto;
+            padding: 35px;
+            border: 4px solid #4b2e20;
+            border-radius: 25px;
+            box-shadow: 8px 8px 0px #19a99b;
+        }
+        h1 {
+            color: #19a99b;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #6b4431;
+            margin-bottom: 25px;
+        }
+        input[type="number"] {
+            width: 85%;
+            padding: 12px;
+            margin: 8px;
+            border: 2px solid #4b2e20;
+            border-radius: 12px;
+            background-color: #e8faf7;
+            color: #4b2e20;
+            font-size: 16px;
+        }
+        input[type="button"] {
+            padding: 12px 20px;
+            margin: 12px 5px;
+            border: 2px solid #4b2e20;
+            border-radius: 15px;
+            background-color: #19a99b;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        input[type="button"]:hover {
+            background-color: #4b2e20;
+        }
+        #result {
+            margin-top: 25px;
+            padding: 15px;
+            color: #19a99b;
+            font-size: 30px;
+            font-weight: bold;
+            border-top: 2px dashed #4b2e20;
+        }
+        .sparkle {
+            color: #4b2e20;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="calculator">
+        <div class="sparkle">✦ ˚｡⋆</div>
+        <h1>♡ Drill 2 ICT♡</h1>
+        <p>Simple Calculator ✧</p>
+
+     <form>
+        <input type="number" id="num1" placeholder="First number">
+        <br>
+        <input type="number" id="num2" placeholder="Second number">
+        <br>
+        <input type="button" py-click="adding_numbers" value="ADD +">
+        <input type="button" py-click="subtracting_numbers" value="SUBTRACT −">
+    </form>
+
+<div id="result"></div>
+<div class="sparkle">⋆｡˚ ✦</div>
+
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
